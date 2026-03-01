@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Speed Challenge</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a002b, #2d004d, #4b0082);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 30px;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 18px 45px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* SIGN UP Button */
+.primary {
+    background: #bb86fc;
+    color: black;
+    box-shadow: 0 0 25px rgba(187,134,252,0.7);
+}
+
+.primary:hover {
+    background: #9b5cff;
+    transform: scale(1.1);
+}
+
+/* LOGIN Button */
+.secondary {
+    border: 2px solid #bb86fc;
+    color: #bb86fc;
+}
+
+.secondary:hover {
+    background: #bb86fc;
+    color: black;
+    transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>
+        Run your fingers across the keyboard and find out how quick you are by typing the sentences below:
+    </h1>
+
+    <div class="button-group">
+        <a href="signup.html" class="btn primary">SIGN UP</a>
+        <a href="login.html" class="btn secondary">LOGIN</a>
+    </div>
+</div>
+
+</body>
+</html>
